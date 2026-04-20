@@ -1,0 +1,36 @@
+﻿/* РљРћРќРўР•Р™РќР•Р  */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Р—РђР“РћР›РћР’РљР */
+h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #1a2a3a;
+    margin-bottom: 24px;
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #2c5f2d, #6b8c42);
+    border-radius: 3px;
+}
+
+hr {
+    display: none;
+}
+
+section {
+    margin: 48px 0;
+}
+

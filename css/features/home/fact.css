@@ -1,0 +1,20 @@
+﻿/* РЎР›РЈР§РђР™РќР«Р™ Р¤РђРљРў */
+.random-fact {
+    margin: 50px 0;
+}
+
+.fact-card {
+    background: linear-gradient(135deg, #2c5f2d, #6b8c42);
+    border-radius: 24px;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 25px rgba(44, 95, 45, 0.3);
+}
+
+.fact-card p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+

@@ -1,0 +1,40 @@
+﻿/* РљРћРњРњР•РќРўРђР РР */
+.comment-item {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    transition: background 0.2s ease;
+}
+
+.comment-item:hover {
+    background: #f0f2f4;
+}
+
+.comment-author {
+    font-weight: 600;
+    color: #1a2a3a;
+}
+
+.comment-date {
+    font-size: 0.7rem;
+    color: #8a9aaa;
+}
+
+.comments-section {
+    margin-top: 30px;
+    border-top: 1px solid #e8ddce;
+    padding-top: 20px;
+}
+
+.comments-list {
+    max-height: 300px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.comment-input-area {
+    display: flex;
+    gap: 10px;
+}
+

@@ -1,0 +1,158 @@
+﻿/* РђР”РђРџРўРР’РќРћРЎРўР¬ */
+@media (max-width: 768px) {
+    .header-flex {
+        flex-direction: column;
+        text-align: center;
+        padding: 12px 0;
+    }
+    
+    .main-nav {
+        justify-content: center;
+    }
+    
+    .hero-full {
+        height: 350px;
+    }
+    
+    .hero-full-content h1 {
+        font-size: 1.6rem;
+    }
+    
+    .hero-full-content p {
+        font-size: 0.9rem;
+    }
+    
+    .container {
+        padding: 0 16px;
+    }
+    
+    .article-card-horizontal {
+        flex-direction: column;
+        height: auto;
+        min-height: auto;
+    }
+    
+    .article-card-image {
+        flex: 0 0 140px;
+        width: 100%;
+        height: 140px;
+    }
+    
+    .article-card-image img {
+        height: 140px;
+    }
+    
+    .article-card-content {
+        padding: 14px;
+    }
+    
+    .article-card-content h3 {
+        white-space: normal;
+        overflow: visible;
+        text-overflow: unset;
+    }
+    
+    .article-card-content p {
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+    }
+    
+    .article-card-footer {
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .auth-form {
+        margin: 20px;
+        padding: 24px;
+    }
+    
+    .row {
+        flex-direction: column;
+    }
+    
+    .col-md-4, .col-md-8 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    
+    .stat-card {
+        padding: 12px;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .stat-icon {
+        font-size: 2rem;
+    }
+    
+    .fact-card p {
+        font-size: 0.95rem;
+    }
+    
+    .top-articles-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .top-article-content h3 {
+        -webkit-line-clamp: 2;
+        line-clamp: 2;
+    }
+    
+    #articleModal .modal-body {
+        padding: 20px !important;
+    }
+    
+    #articleModal .article-image {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    
+    #articleModal .article-image img {
+        max-height: 250px;
+        object-fit: cover;
+    }
+    
+    .comment-input-area {
+        flex-direction: column;
+    }
+    
+    .profile-photo {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .photo-upload-btn, .remove-photo-btn {
+        padding: 5px 12px;
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-full {
+        height: 280px;
+    }
+    
+    .hero-full-content h1 {
+        font-size: 1.3rem;
+    }
+    
+    .page-header h1 {
+        font-size: 1.6rem;
+    }
+}

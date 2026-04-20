@@ -1,0 +1,99 @@
+﻿/* Р›РР§РќР«Р™ РљРђР‘РРќР•Рў */
+.avatar-circle {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #2c5f2d, #6b8c42);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 48px;
+    color: white;
+    box-shadow: 0 10px 25px rgba(44, 95, 45, 0.3);
+}
+
+.stats-card {
+    background: white;
+    border-radius: 24px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c5f2d;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: #8a9aaa;
+}
+
+/* Р¤РћРўРћ РџР РћР¤РР›РЇ */
+.profile-photo-container {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #2c5f2d;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(135deg, #2c5f2d, #6b8c42);
+    display: block;
+    margin: 0 auto;
+}
+
+.profile-photo[src=""],
+.profile-photo:not([src]) {
+    background: linear-gradient(135deg, #2c5f2d, #6b8c42);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    color: white;
+}
+
+.photo-upload-btn {
+    display: inline-block;
+    background: #2c5f2d;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.photo-upload-btn:hover {
+    background: #1e4a1e;
+    transform: translateY(-2px);
+}
+
+.remove-photo-btn {
+    display: inline-block;
+    background: #dc3545;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-left: 8px;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.remove-photo-btn:hover {
+    background: #a71d2a;
+    transform: translateY(-2px);
+}
+

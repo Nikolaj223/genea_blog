@@ -1,0 +1,38 @@
+﻿/* РљРђР РўРћР§РљР РќРђ Р“Р›РђР’РќРћР™ */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: white;
+    border-radius: 24px;
+    padding: 24px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1a2a3a;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #5a6a7a;
+    margin-bottom: 16px;
+}
+
+.card-meta {
+    font-size: 0.8rem;
+    color: #8a9aaa;
+}
+

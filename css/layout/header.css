@@ -1,0 +1,52 @@
+﻿/* РҐР•Р”Р•Р  */
+.header-wrapper {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.logo a {
+    font-size: 1.6rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #2c5f2d 0%, #6b8c42 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-decoration: none;
+    letter-spacing: -0.02em;
+}
+
+.main-nav {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    color: #2c3e4e;
+    text-decoration: none;
+    padding: 8px 18px;
+    font-weight: 500;
+    border-radius: 40px;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.main-nav a:hover {
+    background: linear-gradient(135deg, #2c5f2d 0%, #6b8c42 100%);
+    color: white;
+    transform: translateY(-2px);
+}
+
